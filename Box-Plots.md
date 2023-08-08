@@ -4,10 +4,10 @@ upper and lower quartile (UQ and LQ): 75% and 25% of numerical data
 
 interquartile range (IQR): difference b/w UQ and LQ
 
-whiskers: UQ–1.5 * IQR for the lower whisker, UQ + 1.5 * IQR for the upper whisker
+whiskers: the last data within the fence
 
 fences: end limits of the whiskers
-
+UQ–1.5 * IQR for the lower whisker, UQ + 1.5 * IQR for the upper whisker
 outliers: data point outside the fence
 
 left-skew: 
